@@ -1,34 +1,34 @@
-bajo = 0
-medio = 0
-alto = 0
+low = 0
+half = 0
+high = 0
 
 
 for i in range(1, 6):
-    print("Registro de la persona", i)
+    print("Registration of the person", i)
 
-    nombre = input("Ingrese el nombre: ")
-    dias = int(input("Ingrese los días asistidos en la semana: "))
-    minutos = float(input("Ingrese los minutos promedio entrenados por día: "))
+    name = input("Enter the name: ")
+    day = int(input("Enter the number of days attended during the week : "))
+    minutes = float(input("Enter the average minutes trained per day: "))
 
     
-    if dias < 3:
-        compromiso = "Bajo compromiso"
-        bajo += 1
-    elif dias >= 3 and dias <= 4:
-        compromiso = "Compromiso medio"
-        medio += 1
+    if day < 3:
+        commitment = "Low commitment"
+        low += 1
+    elif day >= 3 and day <= 4:
+        commitment = "Half commitment"
+        half += 1
     else:
-        compromiso = "Compromiso alto"
-        alto += 1
+        commitment  = "High commitment"
+    high += 1
 
 
-    print("\nPersona:", nombre)
-    print("Minutos promedio por día:", minutos)
-    print("Nivel de compromiso:", compromiso)
+    print("Person:", name)
+    print("Average minutes per day:", minutes)
+    print("Comitment level:", commitment)
     print("-----------------------------")
 
 
-print("RESUMEN FINAL")
-print("Personas con bajo compromiso:", bajo)
-print("Personas con compromiso medio:", medio)
-print("Personas con compromiso alto:", alto)
+print("FINAL SUMMARY")
+print("People with low commitment:", low)
+print("People with half commitment:", half)
+print("People with high commitment:", high)
