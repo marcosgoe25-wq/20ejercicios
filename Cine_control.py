@@ -1,29 +1,29 @@
-capacidad = int(input("Ingrese la capacidad total de la sala: "))
+avilyty = int(input("Enter total capacity of the room: "))
 
-total_personas = 0
-niños = 0
-adultos = 0
-adultos_mayores = 0
+person_total = 0
+children = 0
+adults = 0
+older_adult = 0
 
-while total_personas < capacidad : 
+while person_total < avilyty : 
     edad = int(input("Ingrese la edad: "))
     if edad < 18: 
-        niños += 1
+        children += 1
     elif edad < 60:
-        adultos += 1
+        adults += 1
     else: 
-        adultos_mayores += 1
+        older_adult += 1
         
-    total_personas += 1
+    person_total += 1
     
     
     
-print("-----RESULTADOS-----")
-print("Total de personas: ", total_personas)
-print("Niños: ", niños)
-print("Adultos: ", adultos)
-print("Adultos Mayores: ", adultos_mayores)
-if total_personas == capacidad:
+print("-----RESULTS-----")
+print("Total person: ", person_total)
+print("Children: ", children)
+print("Adultos: ", adults)
+print("Older adult: ", older_adult)
+if person_total == avilyty:
     print("La sala esta llena")
 else:
     print("La sala no se encuetra llena")
